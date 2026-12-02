@@ -84,7 +84,7 @@ const rawProjects: Omit<Projects, 'slug'>[] = [
         thumbnail: "/projects/sg-clone-1.webp",
         devType: "Frontend",
         desc: "Secret Garden is a frontend recreation of a modern garden retail experience, built with Next.js and a headless CMS. The project combines dynamic product content, a client-side shopping cart, responsive layouts, and GSAP-powered animation to recreate the feel of a production e-commerce site while exploring modern frontend architecture.",
-        tag: [],
+        tag: ["Featured", "Projects"],
         images: stackImages.filter(i => i.projectTag?.includes('Secret Garden Web')),
         demo: routes.sgclone(),
         github: routes.sgcloneGit(),
