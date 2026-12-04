@@ -41,6 +41,7 @@ function AboutIntro() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-fill"
                     loading='eager'
+                    placeholder='blur'
                 />
             </div>
             <div className="flex flex-col gap-4 md:col-span-3 justify-evenly">
